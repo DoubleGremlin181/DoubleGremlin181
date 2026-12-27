@@ -29,10 +29,10 @@ The rest is just a regular game of Tic-Tac-Toe
     
 ## About Me
 
-Hey there! 👋 My name is Kavish Hukmani, and I'm a passionate 🥇, creative 🎨, and perceptive 🔭 engineer 🔧 with a hands-on approach to problem-solving and an unending thirst for knowledge 📚. Anything and everything that can be classified as technology 💻 fascinates me.
+I'm **Kavish Hukmani**, a data scientist and applied AI engineer working at the intersection of machine learning, AI systems, and product development.
 
-Currently, I'm based in the beautiful city of San Francisco 🌉 where I work as an Analytics Professional 📊 at Meta, developing GenAI features for internal tools 🛠️ used for workplace analytics 🏢 of over 100k employees and contractors worldwide. Previously, I was a Data Scientist 🧑‍🔬 at Unison, focusing on challenges in Finance 💰, Housing 🏠, and Marketing 📣. Before that, I contributed to the Impact Analytics team, developing products that facilitated data-driven decision-making for leading Retail 💃 and CPG 🍫 companies. Oh, and I proudly hold an MS in Business Analytics 📈 from UC Davis 🎓.
+At August Health, I build AI features that thoughtfully bring multimodal AI into senior living workflows, helping caregivers spend less time on paperwork and more time with residents. Before that, I built AI-powered tools and ran large-scale analytics at Meta. Earlier in my career, I worked across nonprofits, real estate, finance, retail, and marketing.
 
-When I'm not immersed in the world of technology, you can find me following a range of sports, from Soccer ⚽ and Formula1 🏎️ to various eSports 🖱️. Apart from that, I love solving puzzles 🧩 and listening to music 🎶.
+My work spans machine learning, deep learning, optimization, analytics, and generative AI. I like approaching problems from both the technical and the product side: finding the opportunities that matter, weighing approaches and their tradeoffs, and building intelligent systems that are useful and reliable in the real world. I hold an MS in Business Analytics from the University of California, Davis, and have a background in Computer Engineering.
 
-I'm always open to new ideas and opportunities. You can learn more about me on my [website](https://kavi.sh/) 🌐 or connect with me on [LinkedIn](https://www.linkedin.com/in/kavish-hukmani/) 👥. Feel free to reach out to me directly at [khukmani@gmail.com](mailto:khukmani@gmail.com) 📧. Let's connect and explore exciting possibilities together! 🚀
+I'm always up for exploring new ideas, collaborating with thoughtful people, and finding ways to make technology work better for everyone. You can learn more about me on my [website](https://kavi.sh/) or connect with me on [LinkedIn](https://www.linkedin.com/in/kavish-hukmani/). Feel free to reach out directly at [khukmani@gmail.com](mailto:khukmani@gmail.com).
